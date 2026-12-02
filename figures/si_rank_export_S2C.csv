@@ -1,0 +1,7 @@
+﻿unit,sample_pool,BSRI_mean_rank,BSRI_order,MultiMP_mean_rank,MultiMP_order
+n/L,Natural,3.0,1,3.14,2
+n/L,Intersection,3.0,1,3.86,3
+n/L,Equal split,3.14,2,2.86,1
+n/kg,Natural,3.0,1,3.29,2
+n/kg,Intersection,3.0,1,4.71,4
+n/kg,Equal split,3.14,2,3.0,1

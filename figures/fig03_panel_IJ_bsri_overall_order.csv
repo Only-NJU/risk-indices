@@ -1,0 +1,14 @@
+﻿unit,compartment,overall_order,order
+n/L,Anthroposphere,1.0,1
+n/L,Coastal_beach,1.0,2
+n/L,Estuarine,1.0,3
+n/L,Freshwater_surface,1.0,4
+n/L,Marine_offshore,1.0,5
+n/L,Sediment_Soil,2.0,6
+n/L,Wastewater_Sludge,1.0,7
+n/kg,Anthroposphere,2.0,1
+n/kg,Coastal_beach,1.0,2
+n/kg,Estuarine,2.0,3
+n/kg,Freshwater_surface,1.0,4
+n/kg,Sediment_Soil,1.0,5
+n/kg,Wastewater_Sludge,1.0,6
