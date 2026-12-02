@@ -25,6 +25,8 @@ CHANNELS = ("PLI", "PHI", "DRI_size")
 
 
 def mid_percentile(values: pd.Series, reference: pd.Series) -> pd.Series:
+    values = pd.Series(values)
+    reference = pd.Series(reference)
     ref = np.sort(pd.to_numeric(reference, errors="coerce").dropna().to_numpy(dtype=float))
     out = pd.Series(np.nan, index=values.index, dtype=float)
     valid = pd.to_numeric(values, errors="coerce")
